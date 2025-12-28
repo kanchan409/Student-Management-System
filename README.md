@@ -1,44 +1,36 @@
-# Student Management System
+# 🚀 Student Management System
 
 A Spring Boot REST API for managing student records using MySQL.
 
 ---
 
-## Technology Stack
-- Java
-- Spring Boot
-- Spring Data JPA
-- MySQL
-- Lombok
-- Jakarta Validation
+## 🛠️ Tech Stack
+- **Java**
+- **Spring Boot**
+- **Spring Data JPA**
+- **Hibernate**
+- **MySQL**
+- **Maven**
+- **REST API**
+- **Git & GitHub**
 
 ---
 
-## Features
-- Save student
-- Get all students
-- Get student by ID
-- Get student by name
-- Update student
-- Delete student
-- Validation
-- Global Exception Handling
+## ✨ Features
+- ✅ Add a new student
+- 📄 View all students
+- 🔍 View student by ID
+- 🧾 View student by Name
+- ✏️ Update student
+- ❌ Delete student
+- ⚠️ Global exception handling
 
 ---
 
-## Run Project
-1. Open project in IntelliJ
-2. Configure MySQL credentials in `application.properties`
-3. Create database `springboot`
-4. Run `StudentManagementSystemApplication`
-5. Test APIs using Postman
+## 🔗 API Endpoints
 
----
-
-## API Endpoints
-
-### Save Student
-`POST /api/student/save`
+### 📌 Save Student
+POST /api/student/save
 
 ```json
 {
@@ -48,16 +40,16 @@ A Spring Boot REST API for managing student records using MySQL.
   "marks": 95,
   "department": "Computer Science"
 }
-Other APIs
-GET /api/student/all
+```
 
-GET /api/student/byId/{id}
+### 📌 Other APIs
+- GET /api/student/all
+- GET /api/student/byId/{id}
+- GET /api/student/byName/{name}
+- PUT /api/student/update/{id}
+- DELETE /api/student/delete/{id}
 
-GET /api/student/byName/{name}
+---
 
-PUT /api/student/update/{id}
-
-DELETE /api/student/delete/{id}
-
-Author
+### 👩‍💻 Author
 Kanchan Kapgate
